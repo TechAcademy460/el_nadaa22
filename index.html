@@ -849,12 +849,12 @@
                 msgSizes += `${item.size} (${item.price})`;
             });
 
-            // رسالة واتساب تحتوي على اسم المنتج + المقاسات + رابط الصورة
+            // رسالة واتساب مع رابط الصورة
             let msg = encodeURIComponent(
                 `🛍️ مرحباً بكم في معرض الندي\n\n` +
                 `اسم المنتج: ${rug.name}\n` +
                 `المقاسات المتاحة: ${msgSizes}\n\n` +
-                `📸 رابط الصورة: ${rug.img}\n\n` +
+                `📸 رابط الصورة: ${window.location.origin}${window.location.pathname}?img=${encodeURIComponent(rug.img)}\n\n` +
                 `للطلب أو الاستفسار، يرجى التواصل معنا.`
             );
 
